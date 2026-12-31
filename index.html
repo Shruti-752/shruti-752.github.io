@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shruti's pixel-art engineering portfolio — PCB design, hardware, sensors and embedded systems." />
+  <title>Shruti Chitale </title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient-background" aria-hidden="true">
+    <div class="cursor-aura"></div>
+    <span class="ambient-node node-one"></span>
+    <span class="ambient-node node-two"></span>
+    <span class="ambient-node node-three"></span>
+    <span class="ambient-node node-four"></span>
+    <span class="ambient-node node-five"></span>
+  </div>
+  <header class="navbar">
+    <a class="logo" href="#home">SHRUTI</a>
+    <button class="menu-button" id="menuButton" aria-label="Open navigation">☰</button>
+    <nav id="navLinks">
+      <a href="#home">Home</a><a href="#about">About</a>
+      <a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HOME: Change the heading and intro text here. -->
+    <section class="hero wrap" id="home">
+      <div class="hero-text">
+        
+        <h1>HEY, SHRUTI THIS SIDE <span class="pink"></span></h1>
+      
+        <p class="intro"> I enjoy taking an idea from a rough sketch to a working project.
+I am  curios about various domains in embedded systems ,currently exploring PCB development and more about embedded .
+          
+        </p>
+        <div class="actions">
+          <a class="button primary" href="#projects">EXPLORE PROJECTS ↓</a>
+         
+        </div>
+       
+      </div>
+
+      <div class="hero-art">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="pixel-spark spark-one">✦</div><div class="pixel-spark spark-two">✧</div>
+        <div class="character-window">
+          <div class="window-bar"><span>SHRUTI'S WORKSPACE</span><span>● ● ●</span></div>
+          <!-- Homepage pixel mascot: replace assets/images/pixel-mascot.webp to use another character. -->
+          <img class="mascot" src="assets/images/pixel-mascot.webp" alt="Pixel-art character working at a computer" />
+          <div class="window-foot"><span class="dot"></span> BUILD SESSION IN PROGRESS</div>
+        </div>
+        <span class="float-label label-one">PCB // 01</span>
+        <span class="float-label label-two">SENSOR_INPUT: ON</span>
+      </div>
+      <a class="scroll-hint" href="#about">SCROLL TO EXPLORE ↓</a>
+    </section>
+
+    <!-- ABOUT: Short text-only introduction; no image in this section. -->
+    <section class="section wrap about-section" id="about">
+      <p class="section-kicker">A LITTLE ABOUT ME</p>
+      <div class="about-copy">
+        <h2 class="section-title">Learning, building<br><em>and exploring.</em></h2>
+        <p>I'm studying Electronics Engineering at VJTI. I love exploring how things work, trying out new ideas and learning by building.</p>
+        <p>I'm currently into PCB design, hardware, sensor integration and embedded systems. I enjoy hands-on experiments and discovering new things along the way.</p>
+      </div>
+    </section>
+
+<!-- PROJECTS: To add a project, copy one project-card and edit its text/image/link.
+         Put project photos in assets/projects/. -->
+    <section class="section wrap" id="projects">
+      <p class="section-kicker">THE THINGS I'VE BEEN MAKING</p>
+      <div class="section-heading"><h2 class="section-title">Built with<br><em>curiosity.</em></h2></div>
+      
+<div class="projects-grid">
+
+  <!-- PCB PROJECT -->
+  <article class="project-card">
+
+    <img
+      src="assets/images/pcb.png"
+      alt="My PCB Design"
+    />
+
+    <div class="project-content">
+
+      <small>PCB DESIGN</small>
+
+      <h3>AIR QAULITY SENSING PCB</h3>
+
+      <p>
+       Designed a custom printed circuit board (PCB) in KiCad for monitoring the surrounding air. The board is intended to take readings from an air sensor and turn them into data that shows air conditions. It uses multiple power rails to supply the circuit with the voltages it needs.
+       
+      </p>
+
+      <div class="tags">
+        <span>I2C protocol</span>
+        <span>PCB Design</span>
+        <span>Electronics</span>
+      </div>
+
+      <a
+        class="project-link"
+        href="https://github.com/Shruti-752/Air_quality_sensor.git"
+        target="_blank"
+      >
+        VIEW PROJECT ↗
+      </a>
+
+    </div>
+  </article>
+
+</div>
+
+    
+
+    <!-- CONTACT: Replace the LinkedIn and email placeholders before publishing. -->
+    <section class="section wrap" id="contact">
+      <p class="section-kicker">CONTACT</p>
+      <div class="contact-window">
+        <div class="window-bar"><span>new_message.exe</span><span>● ● ●</span></div>
+        <div class="contact-content">
+          <p class="hello">GOT AN IDEA OR AN INTERESTING BUILD?</p>
+          <h2>Contact </h2>
+          
+          <div class="contact-links">
+            <a href="https://github.com/Shruti-752" target="_blank" rel="noreferrer">⌘ GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/shruti-chitale-4b3595384/" target="_blank" rel="noreferrer">in LinkedIn ↗</a>
+            <a href="mailto:shrutichitale19@email.com">✉ shrutichitale19@email.com ↗</a>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap"><a class="logo" href="#home">SHRUTI</a><p>Built with curiosity, circuits and a little creativity.</p><a href="#home">BACK TO TOP ↑</a><small>© <span id="year"></span> SHRUTI</small></footer>
+</body>
+</html>
